@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/submit-profile" method="POST">
+    
+    <!-- Account Information Group -->
+    <fieldset style="margin-bottom: 20px; padding: 15px; border: 1px solid #ccc; border-radius: 6px;">
+        <legend style="font-weight: bold; padding: 0 5px;">Account Details</legend>
+        
+        <div style="margin-bottom: 15px;">
+            <label id="lbl-username" for="username" style="display: block; margin-bottom: 5px;">Username:</label>
+            <input type="text" id="username" name="username" required aria-labelledby="lbl-username" style="width: 100%; max-width: 300px; padding: 6px;">
+        </div>
+
+        <div style="margin-bottom: 10px;">
+            <label id="lbl-email" for="email" style="display: block; margin-bottom: 5px;">Email Address:</label>
+            <input type="email" id="email" name="email" required placeholder="alex@example.com" aria-labelledby="lbl-email" style="width: 100%; max-width: 300px; padding: 6px;">
+        </div>
+    </fieldset>
+
+    <!-- Personal Profile Group -->
+    <fieldset style="margin-bottom: 20px; padding: 15px; border: 1px solid #ccc; border-radius: 6px;">
+        <legend style="font-weight: bold; padding: 0 5px;">Personal Profile</legend>
+
+        <div style="margin-bottom: 15px;">
+            <label id="lbl-fullname" for="fullname" style="display: block; margin-bottom: 5px;">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required aria-labelledby="lbl-fullname" style="width: 100%; max-width: 300px; padding: 6px;">
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label id="lbl-phone" for="phone" style="display: block; margin-bottom: 5px;">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="123-456-7890" aria-labelledby="lbl-phone" style="width: 100%; max-width: 300px; padding: 6px;">
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label id="lbl-dob" for="dob" style="display: block; margin-bottom: 5px;">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" aria-labelledby="lbl-dob" style="width: 100%; max-width: 200px; padding: 6px;">
+        </div>
+
+        <div style="margin-bottom: 10px;">
+            <label id="lbl-gender" for="gender" style="display: block; margin-bottom: 5px;">Gender:</label>
+            <select id="gender" name="gender" aria-labelledby="lbl-gender" style="width: 100%; max-width: 200px; padding: 6px;">
+                <option value="">Select an option</option>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="non-binary">Non-binary</option>
+                <option value="prefer-not-to-say">Prefer not to say</option>
+            </select>
+        </div>
+    </fieldset>
+
+    <!-- Submission Buttons -->
+    <div>
+        <button type="submit" style="padding: 10px 20px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+            Save Profile
+        </button>
+        <button type="reset" style="padding: 10px 20px; background-color: #6c757d; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; margin-left: 10px;">
+            Reset Form
+        </button>
+    </div>
+
+</form>
+</body>
+</html>
